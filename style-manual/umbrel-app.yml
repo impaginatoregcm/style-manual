@@ -2,7 +2,7 @@ manifestVersion: 1
 id: style-manual
 name: Style Manual
 tagline: The editorial and publishing manual, as pages
-icon: https://raw.githubusercontent.com/impaginatoregcm/gcm-umbrel-store/main/style-manual/icon.png
+icon: https://raw.githubusercontent.com/impaginatoregcm/style-manual/main/style-manual/icon.png
 category: files
 version: "1.0.0"
 port: 8080
@@ -15,9 +15,9 @@ description: >-
 developer: Le Giornate del Cinema Muto
 website: https://style.gcmpn.it
 submitter: Le Giornate del Cinema Muto
-submission: https://github.com/impaginatoregcm/gcm-umbrel-store
+submission: https://github.com/impaginatoregcm/style-manual
 repo: https://github.com/impaginatoregcm/gcm-umbrel-store
-support: https://github.com/impaginatoregcm/gcm-umbrel-store/issues
+support: https://github.com/impaginatoregcm/style-manual/issues
 gallery: []
 releaseNotes: >-
   First release: manual pages, one page per chapter, plus a single-file edition.
