@@ -3,7 +3,7 @@ id: style-manual
 name: Style Manual
 tagline: The editorial and publishing manual, as pages
 icon: https://raw.githubusercontent.com/impaginatoregcm/gcm-umbrel-store/main/style-manual/icon.png
-category: Productivity
+category: files
 version: "1.0.0"
 port: 8080
 description: >-
