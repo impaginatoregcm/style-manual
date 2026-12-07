@@ -15,7 +15,7 @@ services:
       # The host folder behind /opt/data in the Hermes app, read-only.
       # If "hermes-agent" is not the folder name you see in ~/umbrel/app-data,
       # change that one segment and reinstall.
-      - ${APP_DATA_DIR}/../hermes-agent/data/manual/site:/usr/share/nginx/html:ro
+      - ${APP_DATA_DIR}/../hermes-agent/data/hermes/manual/site:/usr/share/nginx/html:ro
 
   # Optional. Only needed if the existing tunnel (buzz-relay-cd4999) cannot
   # reach this app's docker network — see README, "Cloudflare Access".
