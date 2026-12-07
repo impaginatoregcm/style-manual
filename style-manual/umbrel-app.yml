@@ -1,0 +1,27 @@
+manifestVersion: 1
+id: style-manual
+name: Style Manual
+tagline: The editorial and publishing manual, as pages
+icon: https://raw.githubusercontent.com/CHANGE-ME/gcm-umbrel-store/main/style-manual/icon.png
+category: Productivity
+version: "1.0.0"
+port: 8080
+description: >-
+  Renders the Editorial and Publishing Style Manual of Le Giornate del Cinema
+  Muto di Pordenone from a folder on this Umbrel. Read-only: the pages are
+  generated from the git repository and served as they are.
+
+  Reading only. Editing happens in the repository, never here.
+developer: Le Giornate del Cinema Muto
+website: https://www.giornatecinema.it
+submitter: Le Giornate del Cinema Muto
+submission: https://github.com/CHANGE-ME/gcm-umbrel-store
+repo: https://github.com/CHANGE-ME/gcm-umbrel-store
+support: https://github.com/CHANGE-ME/gcm-umbrel-store/issues
+gallery: []
+releaseNotes: >-
+  First release: manual pages, one page per chapter, plus a single-file edition.
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
